@@ -37,6 +37,7 @@ public class UserService {
         .password(passwordEncoder.encode(dto.password()))
         .name(dto.name())
         .role(dto.role().codigo)
+        .currentLevel(0)
         .build();
 
     UserEntity userEntitySaved = userRepository.save(user);

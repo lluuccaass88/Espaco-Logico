@@ -33,6 +33,9 @@ public class UserEntity {
   @Column(nullable = false)
   private Integer role;
 
+  @Column(nullable = false)
+  private Integer currentLevel;
+
   @CreationTimestamp
   private LocalDateTime createdAt;
 }
