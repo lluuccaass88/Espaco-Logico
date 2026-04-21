@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/Espaco-Logico.iml" filepath="$PROJECT_DIR$/.idea/Espaco-Logico.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/tcc.main.iml" filepath="$PROJECT_DIR$/.idea/modules/tcc.main.iml" />
     </modules>
   </component>
 </project>
